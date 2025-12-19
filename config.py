@@ -1,1 +1,1 @@
-GEMINI_API_KEY ="AIzaSyB0qc_goqxbGUQj9FJZ5cItrnSZppi9bvY"
+GEMINI_API_KEY ="your_api_key"
